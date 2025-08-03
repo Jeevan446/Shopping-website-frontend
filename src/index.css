@@ -1,0 +1,12 @@
+
+@import "tailwindcss";
+*{
+  /* margin: 0px; */
+padding: 0px;
+box-sizing: border-box;
+}
+input{
+  padding-left: 10px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
